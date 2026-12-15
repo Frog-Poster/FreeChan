@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+
+# Compiled output
+target/
+build/
+dist/
+
+# Local backups
+backups/
+*.backup
+*.bak
+*.original
+*.before-*
+*.working
+*.minimal-working
+*.v0.0.1
+
+# Local Freenet test node
+test-node/
+
+# Cryptographic keys and secrets
+identities/
+*.key
+*.pem
+*.secret
+*.priv
+.env
+.env.*
+credentials.json
+
+# Attachment test data
+attachments/test-files/
+attachments/test-results/
+attachments/retrieved/
+
+# Runtime state and test posts
+board/*-state.json
+board/*-post.json
+board/recovery-check.json
+
+# Local deployment identifiers
+contract-id.txt
+delegate-id*.txt
+code-hash.txt
+
+# Logs
+*.log
+
+# Editor and temporary files
+*.swp
+*.tmp
+*~
+.vscode/
+.idea/

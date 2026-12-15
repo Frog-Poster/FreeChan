@@ -1,0 +1,26 @@
+{
+  "name": "freechan",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "webpack --mode production"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@freenetorg/freenet-stdlib": "^0.4.0",
+    "@noble/ed25519": "^3.2.0",
+    "@noble/hashes": "^2.4.0",
+    "bs58": "6.0.0"
+  },
+  "devDependencies": {
+    "ts-loader": "^9.6.2",
+    "typescript": "5.9.3",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.1"
+  }
+}
